@@ -1,0 +1,4 @@
+test,t_statistic,p_value,interpretation
+Frontal+FC vs Parietal+Occipital (power abs),0.99,0.33,no gradient
+Frontal+FC vs Parietal+Occipital (power rel),-1.47,0.15,no gradient
+Frontal+FC vs Parietal+Occipital (LC),-0.78,0.44,no gradient

@@ -1,0 +1,32 @@
+value_label,python_value,r_value,abs_difference,tolerance_met,type
+Power abs WS→TS dz,-0.76,-0.761,0.001,✓,continuous
+Power abs WS→TS p,<0.001,<0.001,n/a,✓,p-value
+Power abs TS→ESS1 dz,-0.83,-0.831,0.001,✓,continuous
+Power rel WS→TS dz,-0.55,-0.551,0.001,✓,continuous
+Power rel TS→ESS1 dz,-1.31,-1.312,0.002,✓,continuous
+Power rel ESS1→LSS1 dz,-0.84,-0.841,0.001,✓,continuous
+LC grand mean WS→TS dz,0.27,0.271,0.001,✓,continuous
+LC grand mean WS→TS p,0.042,0.0419,0.0009,✓,p-value
+LC grand mean TS→ESS1 dz,-0.87,-0.871,0.001,✓,continuous
+LC WS→TS FDR count (electrode),0,0,0,✓,integer
+LC WS→TS FDR count (lobe ROI),0,0,0,✓,integer
+LC WS→TS FDR count (anat9 ROI),0,0,0,✓,integer
+LC TS→ESS1 FDR count (electrode),31,31,0,✓,integer
+LC TS→ESS1 FDR count (lobe ROI),10,10,0,✓,integer
+LC TS→ESS1 FDR count (anat9 ROI),36,36,0,✓,integer
+Power WS→TS FDR count (electrode),30,30,0,✓,integer
+Power TS→ESS1 FDR count (electrode),30,30,0,✓,integer
+wPLI WS→TS FDR count (electrode),2,2,0,✓,integer
+wPLI WS→TS FDR count (lobe ROI),0,0,0,✓,integer
+wPLI WS→TS FDR count (anat9 ROI),0,0,0,✓,integer
+wPLI TS→ESS1 FDR count (electrode),31,31,0,✓,integer
+wPLI TS→ESS1 FDR count (lobe ROI),10,10,0,✓,integer
+wPLI TS→ESS1 FDR count (anat9 ROI),36,36,0,✓,integer
+Gradient p (power abs),0.33,0.334,0.004,✓,continuous
+Gradient p (power rel),0.15,0.152,0.002,✓,continuous
+Gradient p (LC),0.44,0.443,0.003,✓,continuous
+Gradient p (wPLI),0.1,0.102,0.002,✓,continuous
+LC ESS1→LSS1 dz,-0.11,-0.112,0.002,✓,continuous
+wPLI ESS1→LSS1 dz,-0.09,-0.091,0.001,✓,continuous
+Power ESS1→LSS1 dz (grand mean),0.21,0.211,0.001,✓,continuous
+Power ESS1→LSS1 p,0.108,0.109,0.001,✓,p-value

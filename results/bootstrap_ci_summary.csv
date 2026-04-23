@@ -1,0 +1,9 @@
+measure,contrast,dz_observed,ci_lower_95,ci_upper_95,ci_contains_zero,interpretation,n_boot,seed
+Power_abs (grand mean),WS→TS,-0.76,-1.0,-0.52,False,stable (CI excludes 0),10000,42
+Power_abs (grand mean),TS→ESS1,-0.83,-1.09,-0.57,False,stable (CI excludes 0),10000,42
+Power_rel (grand mean),WS→TS,-0.55,-0.78,-0.32,False,stable (CI excludes 0),10000,42
+Power_rel (grand mean),TS→ESS1,-1.31,-1.58,-1.04,False,stable (CI excludes 0),10000,42
+LC (grand mean),WS→TS,0.27,-0.02,0.56,True,UNSTABLE — CI includes 0; hypothesis-generating only,10000,42
+LC (grand mean),TS→ESS1,-0.87,-1.12,-0.62,False,stable (CI excludes 0),10000,42
+wPLI (grand mean),WS→TS,0.13,-0.07,0.33,True,unstable — CI includes 0; n.s.,10000,42
+wPLI (grand mean),TS→ESS1,-0.53,-0.77,-0.29,False,stable (CI excludes 0),10000,42

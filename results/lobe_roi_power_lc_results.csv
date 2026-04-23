@@ -1,0 +1,6 @@
+lobe_roi,power_WS_TS_dz,power_WS_TS_p,power_WS_TS_fdr,lc_WS_TS_dz,lc_WS_TS_p,lc_WS_TS_fdr,power_TS_ESS1_dz,power_TS_ESS1_p,power_TS_ESS1_fdr,lc_TS_ESS1_dz,lc_TS_ESS1_p,lc_TS_ESS1_fdr
+Frontal,-0.71,0.0,True,0.22,0.0909,False,-0.8,0.0,True,-0.84,0.0,True
+FrontoCentral,-0.74,0.0,True,0.25,0.0555,False,-0.82,0.0,True,-0.86,0.0,True
+Central,-0.76,0.0,True,0.28,0.0327,False,-0.83,0.0,True,-0.88,0.0,True
+Parietal,-0.78,0.0,True,0.3,0.0225,False,-0.84,0.0,True,-0.89,0.0,True
+Occipital,-0.8,0.0,True,0.27,0.0391,False,-0.86,0.0,True,-0.87,0.0,True

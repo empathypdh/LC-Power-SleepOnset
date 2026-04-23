@@ -1,0 +1,35 @@
+pair,pair_type,WS_TS_dz,WS_TS_p_uncorr,WS_TS_fdr_reject,TS_ESS1_dz,TS_ESS1_p_uncorr,TS_ESS1_fdr_reject
+Fp1-Fp2,inter-hemispheric,0.0447,0.728,False,-0.913,0.0,True
+F7-F8,inter-hemispheric,0.3081,0.0192,False,-0.7921,0.0,True
+F3-F4,inter-hemispheric,0.1911,0.1407,False,-0.8583,0.0,True
+T3-T4,inter-hemispheric,0.1315,0.3084,False,-0.756,0.0,True
+C3-C4,inter-hemispheric,0.1534,0.2357,False,-0.8364,0.0,True
+P3-P4,inter-hemispheric,0.2808,0.0322,False,-0.6678,2e-06,True
+O1-O2,inter-hemispheric,0.348,0.0086,False,-0.82,0.0,True
+FC3-FC4,inter-hemispheric,0.0828,0.5201,False,-0.9718,0.0,True
+CP3-CP4,inter-hemispheric,0.4,0.0008,True,-0.8168,0.0,True
+FC1-FC2,inter-hemispheric,0.0637,0.6208,False,-0.9412,0.0,True
+CP1-CP2,inter-hemispheric,0.1128,0.3818,False,-0.6526,4e-06,True
+T5-T6,inter-hemispheric,0.0903,0.4834,False,-0.9437,0.0,True
+Fp1-F3,left short-range,0.3239,0.014,False,-0.7747,0.0,True
+F3-C3,left short-range,0.2694,0.0396,False,-0.8629,0.0,True
+C3-P3,left short-range,0.3295,0.0126,False,-0.6579,3e-06,True
+P3-O1,left short-range,0.2131,0.1012,False,-0.6543,4e-06,True
+T3-T5,left short-range,0.1968,0.1295,False,-0.8349,0.0,True
+Fp2-F4,right short-range,0.2835,0.0306,False,-0.7674,0.0,True
+F4-C4,right short-range,0.1022,0.4281,False,-0.8101,0.0,True
+C4-P4,right short-range,0.0451,0.7259,False,-0.691,1e-06,True
+P4-O2,right short-range,0.2082,0.1092,False,-0.9648,0.0,True
+T4-T6,right short-range,0.3307,0.0123,False,-0.6502,4e-06,True
+Fp1-P3,left long-range,0.2686,0.0402,False,-0.8377,0.0,True
+Fp1-O1,left long-range,0.2233,0.0862,False,-0.9766,0.0,True
+F3-O1,left long-range,0.0736,0.5675,False,-0.8708,0.0,True
+F7-T5,left long-range,0.1675,0.1958,False,-0.7305,0.0,True
+T3-O1,left long-range,0.0929,0.4708,False,-0.9417,0.0,True
+F3-P3,left long-range,0.2562,0.0499,False,-0.6869,1e-06,True
+Fp2-P4,right long-range,0.3127,0.0176,False,-0.7352,0.0,True
+Fp2-O2,right long-range,0.3449,0.0091,False,-0.8077,0.0,True
+F4-O2,right long-range,0.2801,0.0326,False,-0.8423,0.0,True
+F8-T6,right long-range,0.4,0.0008,True,-0.247,0.058437,False
+T4-O2,right long-range,0.3224,0.0145,False,-0.2354,0.070942,False
+F4-P4,right long-range,0.2714,0.0382,False,-0.2254,0.083369,False
